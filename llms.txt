@@ -17,7 +17,8 @@
 
 ## Páginas principais
 
-- Táxi Aéreo Executivo: https://www.voeuniair.com.br/taxiaereo
+- Táxi Aéreo Executivo (educativo): https://www.voeuniair.com.br/taxiaereo
+- Táxi Aéreo Executivo (cotação): https://www.voeuniair.com.br/vooexecutivo
 - Transporte Aeromédico: https://www.voeuniair.com.br/voomedico
 - Sobre a UniAir: https://www.voeuniair.com.br/sobre
 - Contato: https://www.voeuniair.com.br/contato
