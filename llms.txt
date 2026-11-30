@@ -1,31 +1,15 @@
 # UniAir Aviação Executiva e Aeromédica
 
-> Empresa brasileira de aviação civil com atuação nacional em táxi aéreo executivo e transporte aeromédico. CNPJ 02.293.790/0001-76.
+> Empresa brasileira que atua desde 1997 em táxi aéreo executivo e transporte aeromédico, com atendimento 24 horas e operações nacionais e internacionais. CNPJ 02.293.790/0001-76.
+
+A UniAir opera com frota própria de aviões e helicópteros e oferece internet a bordo. A disponibilidade de aeronaves, rotas e horários é confirmada após análise de cada solicitação.
 
 ## Serviços
 
-- **Táxi Aéreo Executivo**: Voos privados sob demanda para empresas, executivos e operações corporativas. Planejamento personalizado por rota, data e perfil de uso. Frota própria, pilotos experientes, conectividade a bordo em 100% da frota.
-- **Transporte Aeromédico**: Remoção aérea adulta, pediátrica e neonatal. UTI aérea equipada, equipe médica especializada, cobertura nacional e internacional.
+- [Táxi aéreo executivo](https://www.voeuniair.com.br/vooexecutivo): Voos privados sob demanda. Para solicitar uma cotação, informe origem, destino, data da viagem e número de passageiros.
+- [Transporte aeromédico](https://www.voeuniair.com.br/voomedico): Remoções de pacientes adultos, pediátricos e neonatais com estrutura de UTI aérea e equipe com formação em fisiologia aeroespacial. A transferência de leito a leito pode incluir etapas terrestres e aéreas, conforme avaliação médica e operacional.
 
-## Diferenciais
+## Informações institucionais
 
-- Frota própria com helicópteros e aviões
-- Internet a bordo em toda a frota
-- Sala VIP e hangar próprio
-- Atendimento nacional e operações urgentes
-- Pilotos com experiência comprovada
-
-## Páginas principais
-
-- Táxi Aéreo Executivo (educativo): https://www.voeuniair.com.br/taxiaereo
-- Táxi Aéreo Executivo (cotação): https://www.voeuniair.com.br/vooexecutivo
-- Transporte Aeromédico: https://www.voeuniair.com.br/voomedico
-- Sobre a UniAir: https://www.voeuniair.com.br/sobre
-- Contato: https://www.voeuniair.com.br/contato
-
-## Redes Sociais
-
-- LinkedIn: https://www.linkedin.com/company/voeuniair
-- Instagram: https://www.instagram.com/voeuniair/
-- Facebook: https://www.facebook.com/voeuniair
-- YouTube: https://www.youtube.com/@uniairtaxiaereo
+- [Sobre a UniAir](https://www.voeuniair.com.br/sobre): Histórico da empresa, frota e equipe.
+- [Contato UniAir](https://www.voeuniair.com.br/contato): Canais oficiais de atendimento.
